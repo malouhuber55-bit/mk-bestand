@@ -1,0 +1,88 @@
+product_id,name,unit_price,default_discount,mhd_tracking
+1,Kugelschreiber,0.5,0%,True
+2,Notizblöcke,1.2,0%,True
+3,TimeWise® Age Minimize 3D® 4-in-1 Cleanser,33.5,0%,True
+4,TimeWise® Age Minimize 3D® Day Cream SPF 30,45.5,0%,True
+5,TimeWise® Age Minimize 3D® Day Cream ohne SPF,45.5,0%,True
+6,TimeWise® Age Minimize 3D® Eye Cream,45.5,0%,True
+7,TimeWise® Age Minimize 3D® Night Cream,47.5,0%,True
+8,TimeWise® „Miracle Set“ 3D,159.0,0%,True
+9,TimeWise® Ultimate „Miracle Set“,199.0,0%,True
+10,TimeWise Repair® Volu-Firm® Advanced Lifting Serum,79.0,0%,True
+11,TimeWise Repair® Volu-Firm® Basis-Set,226.0,0%,True
+12,TimeWise Repair® Volu-Firm® Day Cream SPF 30,63.0,0%,True
+13,TimeWise Repair® Volu-Firm® Eye Renewal Cream,55.0,0%,True
+14,TimeWise Repair® Volu-Firm® Foaming Cleanser,37.0,0%,True
+15,TimeWise Repair® Volu-Firm® Lifting Bio-Cellulose Mask,89.0,0%,True
+16,TimeWise Repair® Volu-Firm® Night Treatment,65.0,0%,True
+17,Mary Kay Clinical Solutions™ Calm + Restore Facial Milk,49.0,0%,True
+18,Mary Kay Clinical Solutions™ C + Resveratrol Line-Reducer,39.0,0%,True
+19,Mary Kay Clinical Solutions™ Ferulic + Niacinamide Brightener,39.0,0%,True
+20,Mary Kay Clinical Solutions™ HA + Ceramide Hydrator,39.0,0%,True
+21,Mary Kay Clinical Solutions™ PHA + AHA Resurfacer,39.0,0%,True
+22,"Mary Kay Clinical Solutions™ Retinol 0,5 Serum",89.0,0%,True
+23,"Mary Kay Clinical Solutions™ Retinol 0,5 Set",129.0,0%,True
+24,Botanical Effects® Cleansing Gel,22.0,0%,True
+25,Botanical Effects® Invigorating Scrub,26.0,0%,True
+26,Botanical Effects® Moisturizing Gel,26.0,0%,True
+27,Botanical Effects® Refreshing Toner,22.0,0%,True
+28,Clear Proof® Clarifying Cleanser,24.0,0%,True
+29,Clear Proof® Pore Purifying Serum,27.0,0%,True
+30,Clear Proof® Spot Solution,23.0,0%,True
+31,Mary Kay® Naturally™ Exfoliating Powder,43.0,0%,True
+32,Mary Kay® Naturally™ Moisturizing Stick,45.0,0%,True
+33,Mary Kay® Naturally™ Nourishing Oil,49.0,0%,True
+34,Mary Kay® Naturally™ Purifying Cleanser,35.0,0%,True
+35,Extra Emollient Night Cream,33.0,0%,True
+36,Intense Moisturizing Cream,41.0,0%,True
+37,Mary Kay® Micellar Water,25.0,0%,True
+38,Oil-Free Eye Make-up Remover,24.0,0%,True
+39,Oil-Free Hydrating Gel,41.0,0%,True
+40,TimeWise® Antioxidant Moisturizer,42.0,0%,True
+41,TimeWise® Daytime Defender SPF 30,49.0,0%,True
+42,TimeWise® Eye Cream,48.0,0%,True
+43,TimeWise® Nighttime Recovery,49.0,0%,True
+44,TimeWise® Targeted-Action® Toning Lotion,42.0,0%,True
+45,Satin Hands® No-Rinse Hand Cleanser,12.0,0%,True
+46,Satin Hands® Shea Hand Soap,19.0,0%,True
+47,Satin Hands® Shea Hand Cream,0.0,0%,True
+48,Satin Hands® Shea Hand Scrub,0.0,0%,True
+49,Mary Kay® Silky Setting Powder,27.0,0%,True
+50,Mary Kay® Translucent Powder,27.0,0%,True
+51,Mary Kay® Foundation Primer SPF 15,28.0,0%,True
+52,TimeWise® Matte 3D™ Foundation,28.0,0%,True
+53,TimeWise® Luminous 3D™ Foundation,28.0,0%,True
+54,Mary Kay Perfecting Concealer®,23.0,0%,True
+55,Mary Kay® Undereye Corrector,23.0,0%,True
+56,Mary Kay® Mascara,0.0,0%,True
+57,Mary Kay® Eyeliner Waterproof Liquid,22.0,0%,True
+58,Mary Kay® Brow Liner,13.0,0%,True
+59,Mary Kay Unlimited® Lip Gloss,0.0,0%,True
+60,Mary Kay® Gel Semi-Matte Lipstick,0.0,0%,True
+61,Mary Kay® All-Over Powder Brush,17.0,0%,True
+62,Mary Kay® Cream Color Brush,14.5,0%,True
+63,Mary Kay® Powder Foundation Brush,0.0,0%,True
+64,Skinvigorate Sonic® Hautpflegesystem,89.0,0%,True
+65,Skinvigorate Sonic® Gesichtsmassageaufsatz,25.0,0%,True
+66,Mary Kay® Beauty Blotters® Oil-Absorbing Tissues,9.5,0%,True
+67,Mary Kay® Oil-Free Eye Make-up Remover,24.0,0%,True
+68,Mary Kay® Extra Emollient Night Cream,33.0,0%,True
+69,Mary Kay® Intense Moisturizing Cream,41.0,0%,True
+70,Mary Kay® Oil-Free Hydrating Gel,41.0,0%,True
+71,Mary Kay® Honey Glow Powder,15.0,0%,True
+72,Mary Kay® Satin Body Silk. Citrus Lotus,23.0,0%,True
+73,Mary Kay® Latte Contour,15.0,0%,True
+74,Mary Kay® Palette,22.0,0%,True
+75,Mary Kay® CC Cream L-M,29.0,0%,True
+76,Mary Kay® CC Cream YL,29.0,0%,True
+77,Mary Kay® Shimmer Eyeshadow Graphite,15.0,0%,True
+78,Mary Kay® Shimmer Eyeshadow Amethyst,15.0,0%,True
+79,Mary Kay® Biscotti,10.0,0%,True
+80,Mary Kay® Haselnut,10.0,0%,True
+81,Mary Kay® Golden Move,10.0,0%,True
+82,Mary Kay® Moonstone,10.0,0%,True
+83,Mary Kay® Lipstick Blush Velvt,20.0,0%,True
+84,Mary Kay® Lipstick Rosewood,20.0,0%,True
+85,Mary Kay® Lipstick Ruby,22.0,0%,True
+86,Mary Kay® Mascara Intensity,22.0,0%,True
+87,Mary Kay® Essential Brush Collection,65.0,0%,True
