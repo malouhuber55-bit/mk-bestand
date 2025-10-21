@@ -1,4 +1,5 @@
-import streamlit as stst.set_page_config(
+import streamlit as st
+st.set_page_config(
     page_title="Mary Kay Produkt Bestandsführung 💕",
     page_icon="https://raw.githubusercontent.com/malouhuber55-bit/mk-bestand/main/AppIcon.png",
     layout="wide"
